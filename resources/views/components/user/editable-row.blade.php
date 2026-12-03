@@ -1,4 +1,4 @@
-<?php
+@php
 
 use Livewire\Component;
 use App\Models\User;
@@ -26,8 +26,8 @@ new class extends Component
 
         $this->user->save();
     }
-};
-?>
+}
+@endphp
 
 <flux:table.row>
     <flux:table.cell>{{ $user->name }}</flux:table.cell>

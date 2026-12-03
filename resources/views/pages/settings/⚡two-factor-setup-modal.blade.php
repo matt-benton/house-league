@@ -1,4 +1,4 @@
-<?php
+@php
 
 use Laravel\Fortify\Actions\ConfirmTwoFactorAuthentication;
 use Laravel\Fortify\Actions\EnableTwoFactorAuthentication;
@@ -150,7 +150,8 @@ new class extends Component {
             'buttonText' => __('Continue'),
         ];
     }
-}; ?>
+}
+@endphp
 
 <flux:modal
     name="two-factor-setup-modal"

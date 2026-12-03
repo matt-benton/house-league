@@ -1,4 +1,4 @@
-<?php
+@php
 
 use Livewire\Component;
 use App\Models\League;
@@ -26,8 +26,8 @@ new class extends Component
 
         $this->redirectRoute('dashboard', navigate: true);
     }
-};
-?>
+}
+@endphp
 
 <flux:dropdown position="top" align="start">
     <flux:profile name="{{ $selectedLeague->name }}" icon:trailing="chevron-up-down" />

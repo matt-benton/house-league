@@ -1,4 +1,4 @@
-<?php
+@php
 
 use App\Concerns\ProfileValidationRules;
 /* @chisel-email-verification */
@@ -78,7 +78,8 @@ new #[Title('Profile settings')] class extends Component {
             || (Auth::user() instanceof MustVerifyEmail && Auth::user()->hasVerifiedEmail());
     }
     /* @end-chisel-email-verification */
-}; ?>
+}
+@endphp
 
 <section class="w-full">
     @include('partials.settings-heading')

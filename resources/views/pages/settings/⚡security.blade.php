@@ -1,4 +1,4 @@
-<?php
+@php
 
 use App\Concerns\PasswordValidationRules;
 use Flux\Flux;
@@ -180,7 +180,8 @@ new #[Title('Security settings')] class extends Component {
         $this->twoFactorEnabled = false;
     }
     /* @end-chisel-2fa */
-}; ?>
+}
+@endphp
 
 <section class="w-full">
     @include('partials.settings-heading')
